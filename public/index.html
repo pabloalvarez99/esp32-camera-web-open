@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cámara ESP32</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101718;color:#e8f3ed;font:16px system-ui}main{max-width:960px;margin:4vh auto;padding:20px}header{display:flex;align-items:center;justify-content:space-between;gap:14px}h1{font-size:clamp(26px,5vw,42px);letter-spacing:-1.5px;margin:10px 0}figure{margin:20px 0;background:#182422;border:1px solid #30463d;border-radius:18px;min-height:160px;overflow:hidden}img{display:block;width:100%;height:auto}button{padding:12px 18px;border-radius:10px;border:1px solid #486054;background:#20362d;color:inherit;font:inherit;cursor:pointer}#status{color:#a5c5b4}footer{margin-top:20px;color:#a0b6ab;font-size:14px}</style></head>
+<body><main><header><h1>Cámara ESP32</h1><button id="pause">Pausar</button></header><p id="status" role="status">Conectando con la cámara…</p><figure><img id="frame" alt="Vista en directo de la cámara" hidden></figure><footer>La cámara y el PC deben estar encendidos.</footer></main><script type="module" src="/app.js"></script></body></html>

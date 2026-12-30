@@ -1,0 +1,14 @@
+.vercel
+.env*
+node_modules
+
+.env
+.env.local
+node_modules/
+*.jks
+*.keystore
+*.apk
+*.class
+bin/
+.metadata/
+.claude/settings.local.json
